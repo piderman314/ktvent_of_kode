@@ -1,0 +1,25 @@
+package advent._2026
+
+import advent.DayTest
+import advent.TestInput
+
+class Day4Test : DayTest<Day4>(::Day4) {
+    override fun part1TestInput(): TestInput =
+        mapOf("rgbrgbrgbr" to "3", "?rv" to "2", "o??v???y" to "5", "??bg?v??" to "4", "??b?????" to "1", "???" to "1")
+
+    override fun part2TestInput(): TestInput =
+        mapOf("""rro??
+                ?g
+                ?g???
+                ??r?????
+                ??g?
+                ??
+                yy?v?o
+                ???v
+                b?g??
+                ?y??v?or
+                ????r?o
+                ??
+                ?????
+                ?r??v?r""" to "16")
+}
